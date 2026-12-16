@@ -6,7 +6,7 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
-    "@langchain/community": "^0.2.22",
+    "@langchain/community": "^1.1.29",
     "@sap-cloud-sdk/http-client": "^3.17.0",
     "@sap/cds": "^8.1.0",
     "@sap/cds-hana": "^2.0.0",
@@ -14,7 +14,7 @@
     "@sap/xssec": "^4",
     "cap-llm-plugin": "github:mauriciolauffer/cap-llm-plugin",
     "express": "^4.19.2",
-    "langchain": "^0.2.12",
+    "langchain": "^1.6.12",
     "pdf-lib": "^1.17.1",
     "pdf-parse": "^1.1.1"
   },
