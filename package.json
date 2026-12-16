@@ -13,7 +13,7 @@
     "@sap/xsenv": "^5.2.0",
     "@sap/xssec": "^4",
     "cap-llm-plugin": "github:mauriciolauffer/cap-llm-plugin",
-    "express": "^4.19.2",
+    "express": "^4.22.3",
     "langchain": "^0.2.12",
     "pdf-lib": "^1.17.1",
     "pdf-parse": "^1.1.1"
