@@ -21,7 +21,7 @@
   "devDependencies": {
     "@cap-js/cds-types": "^0.6.3",
     "@cap-js/sqlite": "^1.7.3",
-    "@sap/ux-specification": "^1.120.15",
+    "@sap/ux-specification": "^1.144.13",
     "prettier": "^3.3.3"
   },
   "scripts": {
